@@ -1,11 +1,9 @@
 cmake_minimum_required(VERSION 3.20)
 
-
-# === Including fixed-capacity-containers === #
 include(FetchContent)
-
 set(FETCHCONTENT_BASE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../deps" CACHE STRING "FetchContent Root" FORCE)
 
+# === Including fixed-capacity-containers === #
 FetchContent_Declare(
     fixed_capacity_containers
     GIT_REPOSITORY https://github.com/riciadavinci/fixed-capacity-containers.git
@@ -14,6 +12,17 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(fixed_capacity_containers)
 # =========================================== #
+
+
+# === Including sequelite-cpp === #
+FetchContent_Declare(
+    sequelite_cpp
+    GIT_REPOSITORY https://github.com/riciadavinci/sequelite-cpp.git
+    GIT_TAG        main # Replace with a specific tag/commit hash for stability
+)
+
+FetchContent_MakeAvailable(sequelite_cpp)
+# =============================== #
 
 qt_standard_project_setup()
 
@@ -48,6 +57,7 @@ target_link_libraries(job_buddy
         Qt6::Qml
         Qt6::Quick
         fcc::fcc
+        sequelite::sequelite
 )
 
 set_target_properties(job_buddy PROPERTIES
