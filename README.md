@@ -5,7 +5,7 @@
 [![Qt 6.8+](https://img.shields.io/badge/Qt-6.8%2B-007ACC.svg?logo=qt)](https://www.qt.io/)
 [![CMake](https://img.shields.io/badge/CMake-3.20%2B-064F8C.svg?logo=cmake)](https://cmake.org/)
 [![Build Status](https://github.com/riciadavinci/job-buddy-job-application-tracker/actions/workflows/ci.yaml/badge.svg)](https://github.com/riciadavinci/job-buddy-job-application-tracker/actions)
-[![codecov](https://codecov.io/gh/riciadavinci/job-buddy-job-application-tracker/graph/badge.svg?token=NONE)](https://codecov.io/gh/riciadavinci/)
+[![codecov](https://codecov.io/gh/riciadavinci/job-buddy-job-application-tracker/branch/develop/graph/badge.svg?token=BI1HCM5EDH)](https://codecov.io/gh/riciadavinci/job-buddy-job-application-tracker)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 
