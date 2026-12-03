@@ -17,13 +17,16 @@ FetchContent_MakeAvailable(googletest)
 
 add_executable(job_buddy_test_runner
     core/types/test_response_types.cpp
+    core/thread_safe_cache/test_thread_safe_cache.cpp
 )
 
 target_include_directories(job_buddy_test_runner PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/../src/core
 )
 
-target_link_libraries(job_buddy_test_runner PRIVATE GTest::gtest_main)
+target_link_libraries(job_buddy_test_runner PRIVATE 
+    GTest::gtest_main
+)
 
 target_compile_features(job_buddy_test_runner PRIVATE cxx_std_20)
 
